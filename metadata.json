@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow Kanban",
+  "description": "A modern, fullstack Kanban task management application built with React, Tailwind, and Supabase. Features real-time updates and Google authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
